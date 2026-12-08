@@ -93,7 +93,7 @@ module tb7;
         #20 $finish;
     end
 endmodule
-<img width="1920" height="1080" alt="Screenshot (33)" src="https://github.com/user-attachments/assets/06d6ac07-7fce-45fa-8753-3d64e39dd3ed" />
+
 <img width="1920" height="1080" alt="Screenshot (33)" src="https://github.com/user-attachments/assets/2860f3ed-e397-4fb4-a4c0-b3f7d2591fb2" />
 
 
